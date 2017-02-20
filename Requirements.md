@@ -9,7 +9,7 @@
 
 - The application shall use Twitter API to fetch data.
 - The application shall be developed with Java or Python.
-- The applications shall be an android or web client application.
+- The application shall be an android or a web client application.
 
 # Questions to customer
 
