@@ -15,14 +15,14 @@
 
 # Nonfunctional Requirements
 
-- The application shall use Twitter API to fetch data.
-- The application shall be developed with Java or Python.
--  The application shall be an android or a web client application.
+1. The application shall use Twitter API to fetch data.
+2. The application shall be developed with Java or Python.
+3.  The application shall be an android or a web client application.
 
 # Questions to customer
 
-- Do we have to use another API along with Twitter API?
-- Do we have to focus on a specific domain?
-- For the requirement #2, should any of them turn into a must? If yes, which ones?
-- Must there be charts/graphs in the application?
+1. Do we have to use another API along with Twitter API?
+2. Do we have to focus on a specific domain?
+3. For the requirement #2, should any of them turn into a must? If yes, which ones?
+4. Must there be charts/graphs in the application?
 
