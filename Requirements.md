@@ -2,18 +2,27 @@
 
 # Functional Requirements
 
-- The application shall fetch content from Twitter and process it.
-- The application shall give information based on the processed data.
+1. The application shall fetch content from Twitter and process it.
+2. The application shall give information based on the processed data.
+    
+    2.1 Frequency of hashtags, mentions, words may be displayed.
+
+    2.2 Information about the links (title, type from schema.org) may be given. Type of words using Wordnet may be displayed.
+
+    2.3 Co-occurance information, like the hastags, terms, mentions that exist in the same tweet may be given. 
+
+    2.4 Co-occurance graphs can be displayed as results.
 
 # Nonfunctional Requirements
 
 - The application shall use Twitter API to fetch data.
 - The application shall be developed with Java or Python.
-- The application shall be an android or a web client application.
+-  The application shall be an android or a web client application.
 
 # Questions to customer
 
 - Do we have to use another API along with Twitter API?
 - Do we have to focus on a specific domain?
+- For the requirement #2, should any of them turn into a must? If yes, which ones?
 - Must there be charts/graphs in the application?
 
