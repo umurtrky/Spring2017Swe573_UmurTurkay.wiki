@@ -24,6 +24,14 @@
 
     3.2 System shall bring results of search to the screen including the tweet, account name of the tweet and the date when the tweet is shared in the format like "30.05.2016 13:25:06".
 
+4. System shall  be able to detect the sentiment of the tweets in a search result.
+
+    4.1 System shall detect the sentiment of the tweet(s) selected among the search result by the user.
+
+    4.2 System shall record the sentiment of the tweets if sentiment analysis is done.
+
+5. User shall be able to see the tweets which he/she did sentiment analysis at any time.
+
 # Nonfunctional Requirements
 
 1. The system shall use Twitter API to fetch data.
