@@ -26,9 +26,9 @@
 
 # Nonfunctional Requirements
 
-1. The application shall use Twitter API to fetch data.
-2. The application shall be developed with Java or Python.
-3.  The application shall be an android or a web client application.
+1. The system shall use Twitter API to fetch data.
+2. The system shall be developed with Java or Python.
+3.  The system shall be an android or a web client application.
 
 # Questions to customer
 
