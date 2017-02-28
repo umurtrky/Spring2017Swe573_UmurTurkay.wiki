@@ -38,10 +38,3 @@
 2. The system shall be developed with Java or Python.
 3.  The system shall be an android or a web client application.
 
-# Questions to customer
-
-1. Do we have to use another API along with Twitter API?
-2. Do we have to focus on a specific domain?
-3. For the requirement #2, should any of them turn into a must? If yes, which ones?
-4. Must there be charts/graphs in the application?
-
