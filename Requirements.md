@@ -14,7 +14,7 @@
 
     2.1. User shall enter a unique email address.
 
-    2.2. User shall enter their password, first name, last name, date of birth and his/her favorite football club.
+    2.2. User shall enter their password, first name, last name, date of birth.
 
     2.3. User shall select a secret question and enter an answer to be used in password recovery.
 
@@ -32,9 +32,13 @@
 
 5. User shall be able to see the tweets which he/she did sentiment analysis at any time.
 
+    5.2 User shall be able to see the tweet history as a multi page table.
+
+    5.1 User shall be able to search for tweets which has a specific keyword/hashtag in the history table.
+
 # Nonfunctional Requirements
 
 1. The system shall use Twitter API to fetch data.
-2. The system shall be developed with Java or Python.
-3.  The system shall be an android or a web client application.
+2. The system shall be developed with Java.
+3.  The system shall be a web client application.
 
