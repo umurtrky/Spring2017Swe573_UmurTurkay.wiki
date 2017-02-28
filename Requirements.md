@@ -32,13 +32,14 @@
 
 5. User shall be able to see the tweets which he/she did sentiment analysis at any time.
 
-    5.2 User shall be able to see the tweet history as a multi page table.
+    5.1 User shall be able to see the tweet history as a multi page table.
 
-    5.1 User shall be able to search for tweets which has a specific keyword/hashtag in the history table.
+    5.2 User shall be able to search for tweets which has a specific keyword/hashtag in the history table.
 
 # Nonfunctional Requirements
 
 1. The system shall use Twitter API to fetch data.
 2. The system shall be developed with Java.
-3.  The system shall be a web client application.
+3. The system shall be a web client application.
+4. The system shall use [Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/) for sentiment analysis.
 
