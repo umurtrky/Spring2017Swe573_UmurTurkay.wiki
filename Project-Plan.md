@@ -1,0 +1,28 @@
+#Project Plan
+
+### This is first draft version of the project plan.
+
+| ID | Task Name| Start | Finish | Duration | Predecessors |
+| -------------| ------------- |:-------------:| -----:|-----:|-----:|
+| 1      | _Requirements_| 22.02.2017|05.03.2017|12 days|
+| 1.1      | Refinement  | 22.02.2017| 28.03.2017| 7 days|
+| 1.2 | Mock ups     | 29.02.2017| 05.03.2017| 5 days|
+| 2      | _Design_| 06.03.2017|16.03.2017|11 days|1|
+| 2.1      | System Design| 06.03.2017| 08.03.2017| 3 days|1|
+| 2.2 | UML Diagrams    | 09.03.2017| 16.03.2017| 9 days|1|
+| 3      | _Development_| 17.03.2017|22.04.2017|36 days||
+| 3.1      | Setup | 17.03.2017| 18.03.2017| 2 days||
+| 3.2 | Create a hello world application with Spring    | 18.03.2017| 20.03.2017| 3 days|3.1|
+| 3.3 | Study for front end frameworks to use    | 21.03.2017| 26.03.2017| 6 days||
+| 3.4 | Create static web pages    | 27.03.2017| 01.04.2017| 6 days|1.2|
+| 3.4 | Login and registration    | 01.04.2017| 04.04.2017| 4 days||
+| 3.5 | Fetching data from Twitter    | 05.04.2017| 08.04.2017| 4 days||
+| 3.6 | Sentiment analysis    | 08.04.2017| 11.04.2017| 4 days||
+| 3.7 | Make the pages dynamic by integrating fetched data, sentiment analysis and static pages   | 11.04.2017| 22.04.2017| 12 days|3.4, 3.5, 3.6|
+| 4      | _Test_| 23.04.2017|30.04.2017|8 days||
+| 4.1      | Appy tests and document issues| 23.04.2017| 25.04.2017| 3 days|3.4|
+| 4.2      | Solve issues| 26.04.2017| 28.04.2017| 3 days|4.1|
+| 4.3 | Unit tests   | 29.04.2017| 30.04.2017| 2 days|4.2|
+| 5      | _Deployment_| 01.05.2017|08.05.2017|8 days||
+| 5.1      | Learn how to deploy the project| 01.05.2017| 03.05.2017| 3 days||
+| 5.2      | Deploy the project | 04.05.2017| 08.05.2017| 5 days|4.3|
