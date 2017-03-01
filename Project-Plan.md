@@ -5,7 +5,7 @@
 | ID | Task Name| Start | Finish | Duration | Predecessors |
 | -------------| ------------- |:-------------:| -----:|-----:|-----:|
 | 1      | _Requirements_| 22.02.2017|05.03.2017|12 days|
-| 1.1      | Refinement  | 22.02.2017| 28.03.2017| 7 days|
+| 1.1      | Refinement  | 22.02.2017| 28.02.2017| 7 days|
 | 1.2 | Mock ups     | 29.02.2017| 05.03.2017| 5 days|
 |  | Milestone #1     | 05.03.2017|| |
 | 2      | _Design_| 06.03.2017|16.03.2017|11 days|1|
