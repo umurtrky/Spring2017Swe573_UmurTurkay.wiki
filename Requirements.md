@@ -26,11 +26,13 @@
 
 4. System shall be able to display the sentiments of the tweets according to filters entered by the user.
 
-    4.1 User shall be able to see the results as a multi page table including the tweet itself, account name which shares the tweet, hashtags in the tweet, links in the tweet, sentiment of the tweet, the date when the tweet is shared and search date.
-        
-        4.1.1 Dates shall be in the format like "30.05.2016 13:25:06".
+    4.1 User shall be able to see the results as a multi page table including the tweet itself, account name which shares the tweet, hashtags in the tweet, links in the tweet, sentiment of the tweet, the date when the tweet is shared and create date when the tweet is recorded in the system.
 
-    4.2 User shall be able to filter the results according to the date when the tweet is shared, the search date, search criterias and hashtags.
+        4.1.1 System shall display the sentiment as positive, negative or neutral.
+        
+        4.1.2 Dates shall be in the format like "30.05.2016 13:25:06".
+
+    4.2 User shall be able to filter the results according to the date when the tweet is shared, the create date, search criterias and hashtags.
 
 # Nonfunctional Requirements
 
