@@ -20,7 +20,7 @@
 
 3. System shall listen the Twitter API to find the tweets containing the search criteria(s) defined by the user.
 
-    3.1 User shall be able to add a search criteria. 
+    3.1 User shall be able to add a search criteria.
 
     3.2 System shall listen the Twitter  API for the search criteria(s) until the user stops it.
 
