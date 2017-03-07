@@ -30,12 +30,12 @@
         
         4.1.1 Dates shall be in the format like "30.05.2016 13:25:06".
 
-    4.2 Users shall be able to filter the results according to the date when the tweet is shared, the search date, search criterias and hashtags.
+    4.2 User shall be able to filter the results according to the date when the tweet is shared, the search date, search criterias and hashtags.
 
 # Nonfunctional Requirements
 
 1. The system shall use Twitter API to fetch data.
 2. The system shall be developed with Java.
 3. The system shall be a web client application.
-4. The system shall use [Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/) for sentiment analysis.
+4. The system shall use [Sentiment140 API](http://help.sentiment140.com/api) for sentiment analysis.
 
