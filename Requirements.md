@@ -1,5 +1,3 @@
-### This is just a draft version of requirements. It is going to be improved based on customer feedback.
-
 # Functional Requirements
 
 1. User shall login to/logout from the system.
