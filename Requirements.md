@@ -28,7 +28,7 @@
         
         4.1.2 Dates shall be in the format like "30.05.2016 13:25:06".
 
-    4.2 User shall be able to filter the results according to the date when the tweet is shared, the create date and hashtags.
+    4.2 User shall be able to filter the results according to the date when the tweet is shared, sentiment and hashtags.
 
 # Nonfunctional Requirements
 
