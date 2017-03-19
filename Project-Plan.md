@@ -1,6 +1,6 @@
 ### Last version of the project plan: 
 
-https://app.ganttpro.com/shared/token/d768bb465b085b40e3db499c765bce9f44e582b11b93a3d86eacf96f69f9a967
+[Project Plan](https://app.ganttpro.com/shared/token/d768bb465b085b40e3db499c765bce9f44e582b11b93a3d86eacf96f69f9a967)
 
 ### This is the first, draft version of the project plan:
 
