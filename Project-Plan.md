@@ -17,16 +17,16 @@
 | 3.2 | Create a hello world application with Spring    | 18.03.2017| 20.03.2017| 3 days|3.1|
 | 3.3 | Study for front end frameworks to use    | 21.03.2017| 26.03.2017| 6 days||
 | 3.4 | Create static web pages    | 27.03.2017| 01.04.2017| 6 days|1.2|
-| 3.4 | Login and registration    | 01.04.2017| 04.04.2017| 4 days||
-| 3.5 | Fetching data from Twitter    | 05.04.2017| 08.04.2017| 4 days||
-| 3.6 | Sentiment analysis    | 08.04.2017| 11.04.2017| 4 days||
-| 3.7 | Make the pages dynamic by integrating fetched data, sentiment analysis and static pages   | 11.04.2017| 22.04.2017| 12 days|3.4, 3.5, 3.6|
+| 3.5 | Login and registration    | 01.04.2017| 04.04.2017| 4 days||
+| 3.6 | Fetching data from Twitter    | 05.04.2017| 08.04.2017| 4 days||
+| 3.7 | Sentiment analysis    | 08.04.2017| 11.04.2017| 4 days||
+| 3.8 | Make the pages dynamic by integrating fetched data, sentiment analysis and static pages   | 11.04.2017| 22.04.2017| 12 days|3.5, 3.6, 3.7|
 |  | Milestone #3     | 22.04.2017|| |
 | 4      | _Test_| 23.04.2017|30.04.2017|8 days||
-| 4.1      | Appy tests and document issues| 23.04.2017| 25.04.2017| 3 days|3.4|
+| 4.1      | Apply tests and document issues| 23.04.2017| 25.04.2017| 3 days|3.4|
 | 4.2      | Solve issues| 26.04.2017| 28.04.2017| 3 days|4.1|
-| 4.3 | Unit tests   | 29.04.2017| 30.04.2017| 2 days|4.2|
-|  | Milestone #4     | 30.04.2017|| |
+| 4.3 | Unit tests   | 29.04.2017| 01.05.2017| 2 days|4.2|
+|  | Milestone #4     | 01.05.2017|| |
 | 5      | _Deployment_| 01.05.2017|08.05.2017|8 days||
 | 5.1      | Learn how to deploy the project| 01.05.2017| 03.05.2017| 3 days||
 | 5.2      | Deploy the project | 04.05.2017| 08.05.2017| 5 days|4.3|
