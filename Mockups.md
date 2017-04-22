@@ -12,7 +12,7 @@
 
 3 Hashtag Report
 
-![hashtag_report](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Mockups/Hashtag Report.jpg)
+![hashtag_report](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Mockups/Hashtag%20Report.jpg)
 
 
 
@@ -23,4 +23,4 @@
 
 5 Hashtag Management
 
-![HashtagManagement](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Mockups/Hashtag Management.jpg)
+![HashtagManagement](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Mockups/Hashtag%20Management.jpg)
