@@ -15,7 +15,7 @@
 
 * **Status**
 
-
+    Deliverables of the milestone are not ready. I am behind my schedule for about 5-7 days.
 
 * **Next milestone**
 
