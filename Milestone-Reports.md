@@ -11,9 +11,14 @@
 
     - Login
     - Sentiment Report partially (hashtag column is not included and there are some problems with ui)
+    - Twitter API integrated
 
 * **Status**
 
-       
+
 
 * **Next milestone**
+
+    - Date: 01.05.2017
+    - Objectives: Solving the existing issues and doing the unit tests.
+    - Deliverables: Running application with issues solved and unit test code.
