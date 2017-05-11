@@ -2,7 +2,7 @@
 
 [Project Plan](https://app.ganttpro.com/shared/token/d768bb465b085b40e3db499c765bce9f44e582b11b93a3d86eacf96f69f9a967)
 
-I revised my plan. Because I realised that I gave 4 days to "Deploy the project" task which needs to be only one day. Because I already gave time for learning and testing the deployment in "Learn how to deploy the project" task. I added those 4 days to the task 1.3.8.
+I revised my plan. Because I realised that I gave 4 days to "Deploy the project" task which needs to be only one day. Because I already gave time for learning and testing the deployment in "Learn how to deploy the project" task. I added those 4 days to the task 1.3.8 in the development section.
 
 ### This is the first, draft version of the project plan:
 
