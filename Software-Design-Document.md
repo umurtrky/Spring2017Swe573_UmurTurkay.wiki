@@ -1,0 +1,1 @@
+Click [here](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Software-Design-Document.pdf) to view the Software Design Document.
