@@ -1,1 +1,1 @@
-You can reach the release document from [here](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Release-Document.pdf).
+Click [here](https://github.com/umurtrky/Spring2017Swe573_UmurTurkay/blob/master/Documents/Release-Document.pdf) to read the release document.
